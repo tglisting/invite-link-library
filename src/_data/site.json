@@ -1,0 +1,12 @@
+{
+  "name": "Invite Link Library",
+  "url": "https://invite-link-library.onrender.com",
+  "submitEmail": "hereadvertise.com+invitelinklibrary@gmail.com",
+  "footer": "Invite Link Library is an independent directory. It is not affiliated with, endorsed or sponsored by Telegram FZ-LLC. Telegram is a trademark of its respective owner.",
+  "types": {
+    "channel": { "one": "Channel", "many": "Channels", "path": "/channels/" },
+    "group": { "one": "Group", "many": "Groups", "path": "/groups/" },
+    "bot": { "one": "Bot", "many": "Bots & Mini Apps", "path": "/bots/" }
+  },
+  "cat": { "news": "News", "technology": "Technology", "education": "Education", "entertainment": "Entertainment", "music": "Music", "movies": "Movies & TV", "gaming": "Gaming", "sports": "Sports", "business": "Business", "finance": "Finance", "crypto": "Crypto", "lifestyle": "Lifestyle", "health": "Health", "travel": "Travel", "art": "Art & Design", "other": "Other" }
+}

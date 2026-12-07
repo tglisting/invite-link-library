@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: "Channels · Invite Link Library"
+desc: "Telegram channels catalogued in the Invite Link Library."
+active: channel
+permalink: /channels/
+---
+<h1 class="drawer-title">Channels</h1>
+{% set items = collections.channel %}{% include "cards.njk" %}

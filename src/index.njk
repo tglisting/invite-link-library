@@ -1,0 +1,8 @@
+---
+layout: base.njk
+title: "Invite Link Library: a card catalogue of Telegram channels, groups and bots"
+desc: "Telegram channels, groups and bots, catalogued on index cards. Most recent accessions first."
+active: home
+---
+<h1 class="drawer-title">Recent accessions</h1>
+{% set items = collections.listings | head(40) %}{% include "cards.njk" %}

@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: "Groups · Invite Link Library"
+desc: "Telegram groups catalogued in the Invite Link Library."
+active: group
+permalink: /groups/
+---
+<h1 class="drawer-title">Groups</h1>
+{% set items = collections.group %}{% include "cards.njk" %}

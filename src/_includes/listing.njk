@@ -1,0 +1,13 @@
+---
+layout: base.njk
+---
+{% set tg = tg %}
+<article class="full"><div class="card big"><span class="callno">{{ tg | callno }}</span>
+{% if tg.photo_url %}<img class="ph" src="{{ tg.photo_url }}" alt="" loading="lazy">{% else %}<span class="ph ini" style="--h:{{ tg.slug | hue }}">{{ tg.name | first | upper }}</span>{% endif %}
+<h1 class="title">{{ tg.name }}</h1>
+<dl><dt>Type</dt><dd>{{ site.types[tg.type].one }}{% if tg.mini_app %} with Mini App{% endif %}</dd><dt>Subject</dt><dd>{{ site.cat[tg.category] }}</dd>
+{% if tg.username %}<dt>Handle</dt><dd>@{{ tg.username }}</dd>{% endif %}<dt>Accessioned</dt><dd>{{ tg.created_at | date }}</dd>
+{% if tg.hashtags.length %}<dt>See also</dt><dd>{% for h in tg.hashtags %}#{{ h }} {% endfor %}</dd>{% endif %}</dl>
+<p class="abstract">{{ tg.description }}</p>
+<a class="borrow" href="{{ tg.link }}" rel="nofollow noopener">Borrow on Telegram</a></div>
+<p><a href="{{ site.types[tg.type].path }}">Back to {{ site.types[tg.type].many }}</a></p></article>

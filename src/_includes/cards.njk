@@ -1,0 +1,7 @@
+{% if items.length %}<ul class="cards">{% for p in items %}{% set tg = p.data.tg %}
+<li><a class="card" href="{{ p.url }}"><span class="callno">{{ tg | callno }}</span>
+<span class="title">{{ tg.name }}</span>
+<span class="line">{{ site.types[tg.type].one }}{% if tg.mini_app %} with Mini App{% endif %}. {{ site.cat[tg.category] }}.</span>
+<span class="abstract">{{ tg.description }}</span>
+<span class="acc">Acc. {{ tg.created_at | date }}</span></a></li>{% endfor %}</ul>
+{% else %}<p class="empty">This drawer is empty.</p>{% endif %}
